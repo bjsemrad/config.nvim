@@ -70,7 +70,7 @@ return {
     },
     config = function(_, opts)
       require('kanso').setup(opts)
-      vim.cmd.colorscheme 'kanso-ink'
+      vim.cmd.colorscheme 'kanso-hai'
     end,
   },
 
