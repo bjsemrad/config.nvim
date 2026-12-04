@@ -5,7 +5,7 @@
   "colorblocks.nvim": { "branch": "master", "commit": "93545d81b957e0d208d9f671c45d6fa61f1ba952" },
   "conform.nvim": { "branch": "master", "commit": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82" },
   "gitsigns.nvim": { "branch": "main", "commit": "3a807e2df9b8cf65997d49d41842d6229b484eed" },
-  "kanso.nvim": { "branch": "main", "commit": "9b7fa61cc8879a296ffb2eafbae70055393db4ba" },
+  "kanso.nvim": { "branch": "main", "commit": "ec420319e24e66fe1a722c559fac73f1792345c4" },
   "lazy.nvim": { "branch": "main", "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97" },
   "lazydev.nvim": { "branch": "main", "commit": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d" },
   "mason-lspconfig.nvim": { "branch": "main", "commit": "761d376b5fbe6b21f659432ffadc1205c660176c" },
